@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>조선 신분 상승 퀴즈</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- 글꼴은 화면에 실제로 쓰이는 언어의 것만 내려받습니다 -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Noto+Sans:wght@400;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 상단 막대: 모든 화면 공통 -->
+  <header class="topbar">
+    <button type="button" class="icon-btn" id="btn-home" data-i18n-aria="homeAria">🏠<span data-i18n="home"></span></button>
+    <div class="topbar-title" data-i18n="appTitle"></div>
+    <button type="button" class="icon-btn" id="btn-mute" aria-pressed="false"></button>
+  </header>
+
+  <main id="app">
+
+    <!-- 1. 시작 화면 -->
+    <section class="screen" id="screen-start" data-screen>
+      <div class="hero">
+        <h1 class="brush-title" data-i18n="appTitle"></h1>
+        <p class="hero-sub" data-i18n-html="heroSub"></p>
+        <figure class="char-card">
+          <div class="char-frame"><img src="images/rank_nobi_happy.webp" data-i18n-alt="alt_nobiHappy" alt=""></div>
+          <figcaption class="nameplate" data-i18n="rank_nobi"></figcaption>
+        </figure>
+      </div>
+
+      <form class="panel start-form" id="start-form" novalidate>
+        <fieldset class="lang-field">
+          <legend>🌐 <span data-i18n="language"></span></legend>
+          <div class="lang-list" id="lang-list"></div>
+        </fieldset>
+        <div class="field">
+          <label for="input-number" data-i18n="labelNumber"></label>
+          <input id="input-number" type="number" inputmode="numeric" min="1" max="99" data-i18n-ph="phNumber" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="input-name" data-i18n="labelName"></label>
+          <input id="input-name" type="text" maxlength="20" data-i18n-ph="phName" autocomplete="off">
+        </div>
+        <p class="form-error" id="start-error" role="alert" data-i18n="errEmpty" hidden></p>
+        <button type="submit" class="btn btn-primary btn-big" data-i18n="start"></button>
+        <p class="privacy-note" data-i18n="privacy"></p>
+      </form>
+    </section>
+
+    <!-- 2. 메인 화면 -->
+    <section class="screen" id="screen-main" data-screen hidden>
+      <h2 class="greeting" id="greeting"></h2>
+      <div class="menu-grid">
+        <button type="button" class="menu-card menu-quiz" id="btn-go-lessons">
+          <span class="menu-icon" aria-hidden="true">
+            <!-- 100점 시험지 -->
+            <svg viewBox="0 0 120 120">
+              <g transform="rotate(-6 60 62)">
+                <path d="M26 14 H80 L96 30 V110 H26 Z" fill="#FFFBF0" stroke="#463C30" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M80 14 V30 H96" fill="#E8DCC0" stroke="#463C30" stroke-width="3" stroke-linejoin="round"/>
+                <g stroke="#BCAC8C" stroke-width="3" stroke-linecap="round">
+                  <line x1="34" y1="26" x2="64" y2="26"/>
+                  <line x1="50" y1="60" x2="86" y2="60"/>
+                  <line x1="50" y1="74" x2="86" y2="74"/>
+                  <line x1="50" y1="88" x2="86" y2="88"/>
+                  <line x1="50" y1="102" x2="80" y2="102"/>
+                </g>
+                <g fill="none" stroke="#C0392B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M33 59 l4 4 l7 -9"/>
+                  <path d="M33 73 l4 4 l7 -9"/>
+                  <path d="M33 87 l4 4 l7 -9"/>
+                  <path d="M33 101 l4 4 l7 -9"/>
+                </g>
+              </g>
+              <g transform="rotate(-12 78 38)">
+                <ellipse cx="78" cy="37" rx="29" ry="17" fill="rgba(255,251,240,0.85)" stroke="#C0392B" stroke-width="3.5"/>
+                <text x="78" y="47" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" font-style="italic" fill="#C0392B">100</text>
+                <path d="M54 60 q24 5 48 -2" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+                <path d="M58 66 q21 4 42 -1" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </span>
+          <span class="menu-label" data-i18n="menuQuiz"></span>
+          <span class="menu-desc" data-i18n="menuQuizDesc"></span>
+        </button>
+        <button type="button" class="menu-card menu-interview" id="btn-go-people">
+          <span class="menu-icon" aria-hidden="true">
+            <!-- 마이크를 든 조선의 왕 -->
+            <svg viewBox="0 0 120 120">
+              <path d="M18 120 C20 94 36 82 60 82 C84 82 100 94 102 120 Z" fill="#B3322A" stroke="#463C30" stroke-width="3"/>
+              <circle cx="34" cy="98" r="6" fill="#E0B341" opacity="0.85"/>
+              <circle cx="86" cy="98" r="6" fill="#E0B341" opacity="0.85"/>
+              <circle cx="60" cy="109" r="9" fill="#E0B341" stroke="#8A5A10" stroke-width="2"/>
+              <path d="M55 109 q5 -6 10 0 q-5 5 -8 1" fill="none" stroke="#8A2A20" stroke-width="1.8"/>
+              <path d="M48 84 L60 99 L72 84" fill="none" stroke="#FFF7E6" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M78 106 Q92 104 97 92" fill="none" stroke="#463C30" stroke-width="15" stroke-linecap="round"/>
+              <path d="M78 106 Q92 104 97 92" fill="none" stroke="#B3322A" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="39" cy="62" r="5" fill="#F7D6B8" stroke="#463C30" stroke-width="2.5"/>
+              <circle cx="81" cy="62" r="5" fill="#F7D6B8" stroke="#463C30" stroke-width="2.5"/>
+              <circle cx="60" cy="61" r="21" fill="#F7D6B8" stroke="#463C30" stroke-width="3"/>
+              <circle cx="47" cy="70" r="3.5" fill="#F2A0A0" opacity="0.75"/>
+              <circle cx="73" cy="70" r="3.5" fill="#F2A0A0" opacity="0.75"/>
+              <g fill="none" stroke="#2B2420" stroke-width="2.5" stroke-linecap="round">
+                <path d="M49 64 q3.5 -3.5 7 0"/>
+                <path d="M64 64 q3.5 -3.5 7 0"/>
+                <path d="M51 73 q4.5 -3 9 0 q4.5 -3 9 0"/>
+              </g>
+              <ellipse cx="60" cy="77.5" rx="3.5" ry="2.6" fill="#8A2A20"/>
+              <path d="M56.5 80.5 q3.5 8 7 0 Z" fill="#2B2420"/>
+              <ellipse cx="44" cy="28" rx="8" ry="10" fill="#26211D" stroke="#463C30" stroke-width="2"/>
+              <ellipse cx="76" cy="28" rx="8" ry="10" fill="#26211D" stroke="#463C30" stroke-width="2"/>
+              <path d="M38 52 C38 27 82 27 82 52 Z" fill="#26211D" stroke="#463C30" stroke-width="3"/>
+              <rect x="37" y="45" width="46" height="9" rx="4" fill="#3A332D" stroke="#463C30" stroke-width="2"/>
+              <line x1="90" y1="79" x2="99" y2="96" stroke="#2B2B2B" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="97" cy="92" r="6" fill="#F7D6B8" stroke="#463C30" stroke-width="2"/>
+              <circle cx="88" cy="72" r="8.5" fill="#8C939C" stroke="#3A3D42" stroke-width="2.5"/>
+              <path d="M82 69 h12 M81 73 h14 M83 77 h10" stroke="#5E646C" stroke-width="1.5"/>
+              <g fill="none" stroke="#C9A447" stroke-width="3" stroke-linecap="round">
+                <path d="M101 62 q6 7 0 14"/>
+                <path d="M107 56 q11 13 0 26"/>
+              </g>
+            </svg>
+          </span>
+          <span class="menu-label" data-i18n="menuInterview"></span>
+          <span class="menu-desc" data-i18n="menuInterviewDesc"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. 차시 선택 화면 -->
+    <section class="screen" id="screen-lessons" data-screen hidden>
+      <h2 class="screen-title" data-i18n="lessonsTitle"></h2>
+      <div id="lesson-list"></div>
+    </section>
+
+    <!-- 4. 퀴즈 풀이 화면 -->
+    <section class="screen" id="screen-quiz" data-screen hidden>
+      <div class="quiz-head">
+        <h2 class="quiz-title" id="quiz-lesson-title"></h2>
+        <div class="quiz-stats">
+          <span class="stat stat-retry" id="quiz-retry" data-i18n="retryMode" hidden></span>
+          <span class="stat" id="quiz-progress"></span>
+          <span class="stat stat-score"><span data-i18n="scoreLabel"></span> <b id="quiz-score">0</b> / <span id="quiz-max"></span><span class="score-pop" id="score-pop" hidden></span></span>
+        </div>
+      </div>
+
+      <div class="quiz-body">
+        <!-- 계급 캐릭터 -->
+        <aside class="rank-box">
+          <figure class="char-card">
+            <div class="char-frame"><img id="rank-img" src="images/rank_nobi_happy.webp" alt=""></div>
+            <figcaption class="nameplate" id="rank-name"></figcaption>
+          </figure>
+          <div class="rank-progress">
+            <!-- 전체 점수 막대: 계급이 시작되는 점수 자리에 계급 그림 -->
+            <div class="rank-track">
+              <div class="rank-marks" id="rank-marks"></div>
+              <div class="rank-bar"><div class="rank-bar-fill" id="rank-bar-fill"></div></div>
+              <div class="rank-ticks" id="rank-ticks"></div>
+            </div>
+            <p class="rank-next" id="rank-next"></p>
+          </div>
+          <div class="rank-up" id="rank-up" role="status" hidden></div>
+        </aside>
+
+        <!-- 문제 -->
+        <div class="panel question-panel">
+          <div class="timer" id="timer">
+            <span class="timer-icon" aria-hidden="true">⏳</span>
+            <div class="timer-bar"><div class="timer-fill" id="timer-fill"></div></div>
+            <span class="timer-text" id="timer-text"></span>
+          </div>
+          <p class="q-meta" id="q-meta"></p>
+          <h3 class="q-text" id="q-text"></h3>
+          <div class="q-options" id="q-options"></div>
+          <input class="q-input" id="q-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" hidden>
+          <textarea class="q-input" id="q-essay" hidden></textarea>
+          <p class="form-error" id="q-error" role="alert" hidden></p>
+          <button type="button" class="btn btn-primary btn-big" id="btn-submit" data-i18n="submit"></button>
+          <div class="feedback" id="feedback" role="status" hidden>
+            <p class="fb-title" id="fb-title"></p>
+            <div id="fb-detail"></div>
+            <button type="button" class="btn btn-secondary btn-big" id="btn-next"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 결과 화면 -->
+    <section class="screen" id="screen-result" data-screen hidden>
+      <h2 class="screen-title" data-i18n="resultTitle"></h2>
+      <div class="panel result-card">
+        <p class="result-who" id="result-who"></p>
+        <p class="result-lesson" id="result-lesson"></p>
+        <div class="result-main">
+          <figure class="char-card">
+            <div class="char-frame"><img id="result-img" src="images/rank_nobi_happy.webp" alt=""></div>
+            <figcaption class="nameplate" id="result-rank"></figcaption>
+          </figure>
+          <div class="result-score">
+            <p class="big-score" id="result-score"></p>
+            <p class="result-correct" id="result-correct"></p>
+            <p class="result-msg" id="result-msg"></p>
+          </div>
+        </div>
+        <p class="teacher-note" data-i18n="showTeacher"></p>
+      </div>
+      <div class="result-actions">
+        <button type="button" class="btn btn-primary" id="btn-retry" data-i18n="retry"></button>
+        <button type="button" class="btn btn-gold" id="btn-retry-wrong" data-i18n="retryWrong"></button>
+        <button type="button" class="btn btn-secondary" id="btn-other-lesson" data-i18n="otherLesson"></button>
+      </div>
+      <h3 class="unit-title result-section-title" data-i18n="wrongList"></h3>
+      <div class="wrong-list" id="wrong-list"></div>
+    </section>
+
+    <!-- 6. 인물 선택 화면 -->
+    <section class="screen" id="screen-people" data-screen hidden>
+      <h2 class="screen-title" data-i18n="peopleTitle"></h2>
+      <div class="people-grid" id="people-list"></div>
+    </section>
+
+    <!-- 7. 인터뷰 화면 (대화 → 확인 퀴즈 → 결과) -->
+    <section class="screen" id="screen-interview" data-screen hidden>
+      <div class="iv-layout">
+        <aside class="iv-person">
+          <figure class="char-card">
+            <div class="char-frame"><img id="iv-img" src="images/person_1_yiseonggye.webp" alt=""></div>
+            <figcaption class="nameplate" id="iv-name"></figcaption>
+          </figure>
+          <p class="iv-intro" id="iv-intro"></p>
+        </aside>
+
+        <div class="panel iv-panel">
+          <!-- 대화 -->
+          <div class="iv-talk" id="iv-talk">
+            <div class="iv-chat" id="iv-chat" aria-live="polite"></div>
+            <p class="iv-hint" id="iv-hint"></p>
+            <div class="iv-questions" id="iv-questions"></div>
+            <button type="button" class="btn btn-gold btn-big" id="btn-iv-quiz" data-i18n="ivQuizStart" hidden></button>
+          </div>
+
+          <!-- 확인 퀴즈 -->
+          <div class="iv-quiz" id="iv-quiz" hidden>
+            <h3 class="iv-quiz-title"><span data-i18n="ivQuizTitle"></span> <span class="stat" id="ivq-progress"></span></h3>
+            <div class="timer" id="ivq-timer">
+              <span class="timer-icon" aria-hidden="true">⏳</span>
+              <div class="timer-bar"><div class="timer-fill" id="ivq-timer-fill"></div></div>
+              <span class="timer-text" id="ivq-timer-text"></span>
+            </div>
+            <p class="q-meta" id="ivq-meta"></p>
+            <h3 class="q-text" id="ivq-text"></h3>
+            <div class="q-options" id="ivq-options"></div>
+            <div class="feedback" id="ivq-feedback" role="status" hidden>
+              <p class="fb-title" id="ivq-fb-title"></p>
+              <div id="ivq-fb-detail"></div>
+              <button type="button" class="btn btn-secondary btn-big" id="btn-ivq-next"></button>
+            </div>
+          </div>
+
+          <!-- 결과 -->
+          <div class="iv-done" id="iv-done" hidden>
+            <p class="iv-done-score" id="iv-done-score"></p>
+            <p class="iv-done-msg" id="iv-done-msg"></p>
+            <div class="iv-done-actions">
+              <button type="button" class="btn btn-primary" id="btn-iv-other" data-i18n="ivOther"></button>
+              <button type="button" class="btn btn-secondary" id="btn-iv-main" data-i18n="ivMain"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 차시 연출: 궁궐 대문 (열림·닫힘) -->
+  <div class="gate" id="gate" aria-hidden="true" hidden>
+    <div class="gate-light"></div>
+    <div class="gate-rays-gold"></div>
+    <div class="gate-rays"></div>
+    <div class="gate-rays-fine"></div>
+    <div class="gate-sparkle"></div>
+    <div class="gate-doors">
+      <div class="gate-door gate-door-left">
+        <div class="gate-band gate-band-top"></div><div class="gate-studs"></div><div class="gate-band gate-band-bottom"></div><div class="gate-ring"></div>
+      </div>
+      <div class="gate-door gate-door-right">
+        <div class="gate-band gate-band-top"></div><div class="gate-studs"></div><div class="gate-band gate-band-bottom"></div><div class="gate-ring"></div>
+      </div>
+      <div class="gate-seam"></div>
+    </div>
+    <div class="gate-flash"></div>
+    <div class="gate-pillar gate-pillar-left"></div>
+    <div class="gate-pillar gate-pillar-right"></div>
+    <div class="gate-beam"></div>
+    <div class="gate-roof"></div>
+    <div class="gate-plaque"><span class="gate-plaque-no" id="gate-no"></span><span class="gate-plaque-title" id="gate-title"></span></div>
+  </div>
+
+  <!-- 정답일 때 3초간: 지금 계급의 위풍당당한 그림 (누르면 바로 다음 문제) -->
+  <div class="cheer" id="cheer" role="status" hidden>
+    <div class="cheer-confetti" id="cheer-confetti" aria-hidden="true"></div>
+    <div class="cheer-card">
+      <div class="cheer-burst" aria-hidden="true"></div>
+      <div class="char-frame"><img id="cheer-img" src="images/rank_nobi_happy.webp" alt=""></div>
+      <p class="nameplate" id="cheer-rank"></p>
+      <p class="cheer-text" id="cheer-text"></p>
+      <p class="cheer-rankup" id="cheer-rankup" hidden></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="lang.js"></script>
+  <script src="data.js"></script>
+  <script src="sound.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

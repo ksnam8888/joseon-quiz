@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E8CB"/><stop offset="1" stop-color="#DEC797"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#50565E"/><stop offset="1" stop-color="#26292E"/></linearGradient>
+<pattern id="stone" width="48" height="24" patternUnits="userSpaceOnUse"><rect width="48" height="24" fill="#CDBFA0"/><path d="M0 0 H48 M0 12 H48 M24 0 V12 M0 12 V24 M48 12 V24" stroke="#8C7B5B" stroke-width="1.4"/></pattern>
+<pattern id="brick" width="20" height="10" patternUnits="userSpaceOnUse"><rect width="20" height="10" fill="#6E6760"/><path d="M0 0 H20 M10 0 V10" stroke="#4A443E" stroke-width="1"/></pattern>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .18 0"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#sky)"/>
+<path d="M0 320 Q160 230 330 290 Q500 220 800 300 L800 500 L0 500Z" fill="#A9997A" opacity=".45"/>
+<!-- 성벽 -->
+<rect x="0" y="318" width="800" height="182" fill="url(#stone)"/>
+<rect x="0" y="292" width="800" height="28" fill="url(#brick)"/>
+<g fill="#F1E4C4">
+<rect x="18" y="292" width="14" height="14"/><rect x="78" y="292" width="14" height="14"/><rect x="138" y="292" width="14" height="14"/><rect x="198" y="292" width="14" height="14"/>
+<rect x="588" y="292" width="14" height="14"/><rect x="648" y="292" width="14" height="14"/><rect x="708" y="292" width="14" height="14"/><rect x="768" y="292" width="14" height="14"/>
+</g>
+<!-- 옹성(반달 모양 바깥 성) -->
+<path d="M250 500 L250 370 Q400 300 550 370 L550 500Z" fill="url(#stone)" stroke="#6E5E44" stroke-width="2"/>
+<path d="M250 372 Q400 302 550 372 L550 352 Q400 282 250 352Z" fill="url(#brick)"/>
+<!-- 성문 -->
+<rect x="300" y="232" width="200" height="140" fill="url(#stone)" stroke="#6E5E44" stroke-width="2"/>
+<path d="M360 372 L360 312 Q400 272 440 312 L440 372Z" fill="#2A221A" stroke="#6E5E44" stroke-width="3"/>
+<!-- 문루 아래층 -->
+<rect x="318" y="190" width="164" height="44" fill="#E6D6AE"/>
+<g fill="#8A2A20"><rect x="318" y="190" width="9" height="44"/><rect x="358" y="190" width="9" height="44"/><rect x="396" y="190" width="9" height="44"/><rect x="434" y="190" width="9" height="44"/><rect x="473" y="190" width="9" height="44"/></g>
+<rect x="314" y="182" width="172" height="9" fill="#2D5842"/>
+<path d="M276 196 Q296 172 330 170 L470 170 Q504 172 524 196 Q500 184 470 184 L330 184 Q300 184 276 196Z" fill="url(#roof)"/>
+<!-- 문루 위층 -->
+<rect x="340" y="132" width="120" height="40" fill="#E6D6AE"/>
+<g fill="#8A2A20"><rect x="340" y="132" width="8" height="40"/><rect x="378" y="132" width="8" height="40"/><rect x="414" y="132" width="8" height="40"/><rect x="452" y="132" width="8" height="40"/></g>
+<rect x="336" y="125" width="128" height="8" fill="#2D5842"/>
+<path d="M292 138 Q314 112 350 110 L450 110 Q486 112 508 138 Q484 126 450 126 L350 126 Q316 126 292 138Z" fill="url(#roof)"/>
+<path d="M350 112 L380 82 L420 82 L450 112Z" fill="#3A3E44"/>
+<line x1="376" y1="83" x2="424" y2="83" stroke="#1E2024" stroke-width="6" stroke-linecap="round"/>
+<!-- 깃발 -->
+<line x1="610" y1="292" x2="610" y2="212" stroke="#3A2614" stroke-width="3"/><path d="M610 214 L650 224 L610 240Z" fill="#A9822B"/>
+<line x1="190" y1="292" x2="190" y2="212" stroke="#3A2614" stroke-width="3"/><path d="M190 214 L230 224 L190 240Z" fill="#8A2A20"/>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

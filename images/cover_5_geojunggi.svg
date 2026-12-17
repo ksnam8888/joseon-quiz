@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E8CB"/><stop offset="1" stop-color="#DEC797"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6438"/><stop offset="1" stop-color="#6A4A26"/></linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .18 0"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#sky)"/>
+<!-- 뒤 성벽 -->
+<path d="M0 360 L800 360 L800 300 L0 300Z" fill="#CDBFA0" opacity=".6"/>
+<g stroke="#8C7B5B" stroke-opacity=".5"><line x1="0" y1="330" x2="800" y2="330"/></g>
+<rect y="400" width="800" height="100" fill="#B9A57C"/>
+<!-- 거중기 틀 -->
+<g stroke="#3A2614" stroke-width="2">
+<rect x="250" y="120" width="300" height="22" fill="url(#wood)"/>
+<rect x="270" y="142" width="20" height="270" fill="url(#wood)"/>
+<rect x="510" y="142" width="20" height="270" fill="url(#wood)"/>
+<rect x="290" y="250" width="220" height="14" fill="url(#wood)"/>
+<path d="M270 412 L230 412 L280 300Z" fill="url(#wood)"/>
+<path d="M530 412 L570 412 L520 300Z" fill="url(#wood)"/>
+</g>
+<!-- 위 도르래 -->
+<g fill="#C9A86A" stroke="#3A2614" stroke-width="2">
+<circle cx="360" cy="160" r="16"/><circle cx="400" cy="160" r="16"/><circle cx="440" cy="160" r="16"/>
+</g>
+<g fill="#3A2614"><circle cx="360" cy="160" r="4"/><circle cx="400" cy="160" r="4"/><circle cx="440" cy="160" r="4"/></g>
+<!-- 아래 도르래 -->
+<rect x="350" y="268" width="100" height="16" fill="url(#wood)" stroke="#3A2614" stroke-width="2"/>
+<g fill="#C9A86A" stroke="#3A2614" stroke-width="2"><circle cx="372" cy="296" r="14"/><circle cx="428" cy="296" r="14"/></g>
+<!-- 밧줄 -->
+<g stroke="#5A4630" stroke-width="2.4" fill="none">
+<line x1="346" y1="164" x2="358" y2="296"/><line x1="374" y1="164" x2="386" y2="296"/><line x1="414" y1="164" x2="414" y2="296"/><line x1="454" y1="164" x2="442" y2="296"/>
+<path d="M344 160 Q300 170 220 336"/>
+<line x1="372" y1="310" x2="372" y2="336"/><line x1="428" y1="310" x2="428" y2="336"/>
+</g>
+<!-- 매단 돌 -->
+<path d="M340 336 L460 336 L470 388 L330 388Z" fill="#9A958C" stroke="#4A453E" stroke-width="2.4"/>
+<path d="M352 350 L448 352" stroke="#6E6A62" stroke-width="2"/>
+<!-- 물레(녹로) -->
+<g stroke="#3A2614" stroke-width="2">
+<rect x="160" y="352" width="120" height="14" fill="url(#wood)"/>
+<rect x="170" y="352" width="12" height="60" fill="url(#wood)"/><rect x="258" y="352" width="12" height="60" fill="url(#wood)"/>
+<circle cx="220" cy="340" r="34" fill="none" stroke-width="5"/>
+<line x1="220" y1="300" x2="220" y2="380" stroke-width="4"/><line x1="180" y1="340" x2="260" y2="340" stroke-width="4"/>
+<line x1="192" y1="312" x2="248" y2="368" stroke-width="4"/><line x1="248" y1="312" x2="192" y2="368" stroke-width="4"/>
+<circle cx="220" cy="340" r="8" fill="#C9A86A"/>
+</g>
+<!-- 땅 위 돌들 -->
+<g fill="#A39E94" stroke="#4A453E" stroke-width="2"><path d="M600 412 L690 412 L696 440 L594 440Z"/><path d="M620 384 L680 384 L686 412 L614 412Z"/><path d="M60 420 L140 420 L146 446 L54 446Z"/></g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

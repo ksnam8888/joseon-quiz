@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<defs>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .16 0 0 0 .22 0"/></filter>
+<radialGradient id="g" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#F6ECD3"/><stop offset="1" stop-color="#DCC79C"/></radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<rect width="800" height="500" filter="url(#n)"/>
+<rect x="34" y="26" width="732" height="448" fill="none" stroke="#5A3A1C" stroke-width="5"/>
+<rect x="44" y="36" width="712" height="428" fill="none" stroke="#5A3A1C" stroke-width="1.6"/>
+<line x1='676' y1='36' x2='676' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='712' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='700' fill='#8A2A20' text-anchor='middle'>어</text>
+<text x='712' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='700' fill='#8A2A20' text-anchor='middle'>제</text>
+<text x='712' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='700' fill='#8A2A20' text-anchor='middle'>왈</text>
+<line x1='604' y1='36' x2='604' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='640' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>국</text>
+<text x='640' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>지</text>
+<text x='640' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>어</text>
+<text x='640' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>음</text>
+<text x='640' y='266' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>이</text>
+<text x='640' y='306' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>호</text>
+<text x='640' y='346' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>중</text>
+<text x='640' y='386' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>국</text>
+<line x1='532' y1='36' x2='532' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='568' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>여</text>
+<text x='568' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>문</text>
+<text x='568' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>자</text>
+<text x='568' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>불</text>
+<text x='568' y='246' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>상</text>
+<text x='568' y='286' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>유</text>
+<text x='568' y='326' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>통</text>
+<line x1='460' y1='36' x2='460' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='496' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>고</text>
+<text x='496' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>우</text>
+<text x='496' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>민</text>
+<text x='496' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>유</text>
+<text x='496' y='246' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>소</text>
+<text x='496' y='286' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>욕</text>
+<text x='496' y='326' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>언</text>
+<line x1='388' y1='36' x2='388' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='424' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>이</text>
+<text x='424' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>종</text>
+<text x='424' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>부</text>
+<text x='424' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>득</text>
+<text x='424' y='246' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>신</text>
+<text x='424' y='286' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>기</text>
+<text x='424' y='326' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>정</text>
+<text x='424' y='366' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>자</text>
+<text x='424' y='406' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>다</text>
+<text x='424' y='446' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>의</text>
+<line x1='316' y1='36' x2='316' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='352' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>여</text>
+<text x='352' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>위</text>
+<text x='352' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>차</text>
+<text x='352' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>민</text>
+<text x='352' y='246' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>연</text>
+<line x1='244' y1='36' x2='244' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='280' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>신</text>
+<text x='280' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>제</text>
+<text x='280' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>이</text>
+<text x='280' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>십</text>
+<text x='280' y='246' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>팔</text>
+<text x='280' y='286' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>자</text>
+<line x1='172' y1='36' x2='172' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='208' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>욕</text>
+<text x='208' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>사</text>
+<text x='208' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>인</text>
+<text x='208' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>인</text>
+<text x='208' y='246' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>이</text>
+<text x='208' y='286' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>습</text>
+<line x1='100' y1='36' x2='100' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+<text x='136' y='86' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>편</text>
+<text x='136' y='126' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>어</text>
+<text x='136' y='166' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>일</text>
+<text x='136' y='206' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>용</text>
+<text x='136' y='246' font-family="Gungsuh, 궁서, GungSeo, 'Noto Serif KR', serif" font-size='38' font-weight='400' fill='#1C1814' text-anchor='middle'>이</text>
+<line x1='748' y1='36' x2='748' y2='464' stroke='#6E4A26' stroke-opacity='.35' stroke-width='1.2'/>
+</svg>

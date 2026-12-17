@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4E8CB"/><stop offset="1" stop-color="#DCC497"/></linearGradient>
+<linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9B873"/><stop offset="1" stop-color="#B08A45"/></linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .18 0"/></filter>
+<filter id="sh"><feDropShadow dx="6" dy="8" stdDeviation="6" flood-color="#3A2A12" flood-opacity=".45"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<!-- 뒤에 펼친 책장 -->
+<g filter="url(#sh)">
+<rect x="430" y="90" width="250" height="330" fill="#F3EBD6" stroke="#8B7350" stroke-width="2"/>
+<rect x="446" y="106" width="218" height="298" fill="none" stroke="#7A4E2A" stroke-width="3"/>
+<g stroke="#7A4E2A" stroke-opacity=".4"><line x1="490" y1="106" x2="490" y2="404"/><line x1="534" y1="106" x2="534" y2="404"/><line x1="578" y1="106" x2="578" y2="404"/><line x1="622" y1="106" x2="622" y2="404"/></g>
+<g font-family="Gungsuh, 궁서, GungSeo, serif" font-size="30" fill="#1C1814" text-anchor="middle">
+<text x="643" y="148">國</text><text x="643" y="184">之</text><text x="643" y="220">語</text><text x="643" y="256">音</text>
+<text x="600" y="148">與</text><text x="600" y="184">文</text><text x="600" y="220">字</text><text x="600" y="256">不</text>
+<text x="556" y="148">故</text><text x="556" y="184">愚</text><text x="556" y="220">民</text><text x="556" y="256">有</text>
+<text x="512" y="148">而</text><text x="512" y="184">終</text><text x="512" y="220">不</text><text x="512" y="256">得</text>
+<text x="468" y="148">予</text><text x="468" y="184">爲</text><text x="468" y="220">此</text><text x="468" y="256">憫</text>
+</g>
+<g font-family="Gungsuh, 궁서, GungSeo, serif" font-size="34" font-weight="700" fill="#8A2A20" text-anchor="middle">
+<text x="512" y="330">ㄱ</text><text x="556" y="330">ㄴ</text><text x="600" y="330">ㅁ</text><text x="643" y="330">ㅅ</text>
+<text x="512" y="380">ㆍ</text><text x="556" y="380">ㅡ</text><text x="600" y="380">ㅣ</text><text x="643" y="380">ㅇ</text>
+</g>
+</g>
+<!-- 표지 (선장본: 오른쪽을 실로 꿰맴) -->
+<g filter="url(#sh)">
+<rect x="150" y="70" width="290" height="370" fill="url(#cover)" stroke="#6E5026" stroke-width="2"/>
+<g fill="none" stroke="#6E5026" stroke-opacity=".25"><path d="M160 120 Q290 110 430 130"/><path d="M160 200 Q290 190 430 210"/><path d="M160 290 Q290 280 430 300"/><path d="M160 380 Q290 370 430 390"/></g>
+<line x1="408" y1="70" x2="408" y2="440" stroke="#6E5026" stroke-width="2"/>
+<g fill="#5A3A16"><circle cx="420" cy="100" r="4"/><circle cx="420" cy="190" r="4"/><circle cx="420" cy="320" r="4"/><circle cx="420" cy="410" r="4"/></g>
+<g stroke="#3A2A12" stroke-width="3"><line x1="420" y1="100" x2="440" y2="100"/><line x1="420" y1="190" x2="440" y2="190"/><line x1="420" y1="320" x2="440" y2="320"/><line x1="420" y1="410" x2="440" y2="410"/><line x1="420" y1="100" x2="420" y2="70"/><line x1="420" y1="410" x2="420" y2="440"/></g>
+<!-- 제목 쪽지 -->
+<rect x="178" y="96" width="74" height="250" fill="#FBF5E4" stroke="#6E5026" stroke-width="2"/>
+<g font-family="Gungsuh, 궁서, GungSeo, serif" font-size="46" font-weight="700" fill="#1C1814" text-anchor="middle">
+<text x="215" y="150">訓</text><text x="215" y="206">民</text><text x="215" y="262">正</text><text x="215" y="318">音</text>
+</g>
+</g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2E5C6"/><stop offset="1" stop-color="#D9C292"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9C978E"/><stop offset=".5" stop-color="#B7B2A8"/><stop offset="1" stop-color="#8A857C"/></linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .18 0"/></filter>
+<filter id="sh"><feDropShadow dx="6" dy="6" stdDeviation="5" flood-color="#3A2A12" flood-opacity=".4"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#sky)"/>
+<!-- 먼 바다와 서양 배 -->
+<rect y="300" width="800" height="40" fill="#6F8DA0" opacity=".55"/>
+<g opacity=".55" fill="#3A3A3A">
+<path d="M80 298 L170 298 L160 310 L90 310Z"/><line x1="110" y1="298" x2="110" y2="248" stroke="#3A3A3A" stroke-width="2"/><line x1="140" y1="298" x2="140" y2="256" stroke="#3A3A3A" stroke-width="2"/>
+<path d="M112 252 L132 262 L112 272Z"/><path d="M112 276 L136 284 L112 292Z"/><path d="M142 260 L158 270 L142 278Z"/>
+<rect x="124" y="280" width="6" height="18"/><path d="M127 280 q-6 -14 6 -26" fill="none" stroke="#777" stroke-width="3"/>
+</g>
+<!-- 언덕 -->
+<path d="M0 340 Q200 300 400 330 Q600 300 800 340 L800 500 L0 500Z" fill="#B8A57A"/>
+<path d="M0 420 Q300 390 800 430 L800 500 L0 500Z" fill="#A6936A"/>
+<!-- 척화비 -->
+<g filter="url(#sh)">
+<rect x="300" y="404" width="200" height="34" fill="#8F8A80" stroke="#4A453E" stroke-width="2"/>
+<rect x="338" y="122" width="124" height="284" fill="url(#stone)" stroke="#4A453E" stroke-width="2"/>
+<path d="M322 128 L400 84 L478 128Z" fill="#7E796F" stroke="#4A453E" stroke-width="2"/>
+<rect x="322" y="122" width="156" height="10" fill="#6E6960"/>
+</g>
+<g font-family="Gungsuh, 궁서, GungSeo, serif" fill="#2A2620" text-anchor="middle">
+<g font-size="27" font-weight="700">
+<text x="428" y="176">洋</text><text x="428" y="210">夷</text><text x="428" y="244">侵</text><text x="428" y="278">犯</text>
+<text x="400" y="176">非</text><text x="400" y="210">戰</text><text x="400" y="244">則</text><text x="400" y="278">和</text>
+<text x="372" y="176">主</text><text x="372" y="210">和</text><text x="372" y="244">賣</text><text x="372" y="278">國</text>
+</g>
+<g font-size="12"><text x="372" y="312">戒</text><text x="372" y="326">我</text><text x="372" y="340">萬</text><text x="372" y="354">年</text><text x="372" y="368">子</text><text x="372" y="382">孫</text></g>
+</g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>
