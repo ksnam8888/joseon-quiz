@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D6AE"/><stop offset="1" stop-color="#C9A974"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D6680"/><stop offset="1" stop-color="#1F3B50"/></linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .16 0"/></filter>
+<g id="ship">
+<path d="M-56 -4 L56 -4 L42 20 L-42 20Z" fill="#8A6A44" stroke="#3A2614" stroke-width="2"/>
+<rect x="-50" y="-10" width="100" height="8" fill="#6B4A2B" stroke="#3A2614" stroke-width="1.5"/>
+<line x1="0" y1="0" x2="0" y2="-62" stroke="#2A2420" stroke-width="3"/>
+<rect x="-26" y="-58" width="52" height="46" fill="#E8E0CC" stroke="#6E665A" stroke-width="2"/>
+<g stroke="#6E665A" stroke-width="1.5"><line x1="-26" y1="-43" x2="26" y2="-43"/><line x1="-26" y1="-28" x2="26" y2="-28"/></g>
+</g>
+</defs>
+<rect width="800" height="500" fill="url(#sky)"/>
+<!-- 조선 해안과 연기 -->
+<path d="M0 260 Q60 200 140 230 Q200 180 260 250 L260 300 L0 300Z" fill="#8C7B5B"/>
+<g fill="#6E6760" opacity=".5"><circle cx="90" cy="170" r="26"/><circle cx="110" cy="130" r="20"/><circle cx="130" cy="96" r="16"/><circle cx="190" cy="160" r="20"/><circle cx="205" cy="126" r="15"/></g>
+<rect y="290" width="800" height="210" fill="url(#sea)"/>
+<!-- 몰려오는 배들 -->
+<use href="#ship" transform="translate(360 330) scale(.9)"/>
+<use href="#ship" transform="translate(560 320) scale(.9)"/>
+<use href="#ship" transform="translate(720 330) scale(.95)"/>
+<use href="#ship" transform="translate(460 380) scale(1.1)"/>
+<use href="#ship" transform="translate(650 390) scale(1.2)"/>
+<use href="#ship" transform="translate(380 455) scale(1.25)"/>
+<use href="#ship" transform="translate(560 460) scale(1.3)"/>
+<use href="#ship" transform="translate(740 465) scale(1.3)"/>
+<!-- 방향 화살표 -->
+<g fill="none" stroke="#8A2A20" stroke-width="5" opacity=".6"><path d="M780 260 L640 260"/><path d="M656 248 L640 260 L656 272"/></g>
+<g fill="none" stroke="#E8DCC0" stroke-width="2.4" opacity=".5"><path d="M300 470 q20 -10 40 0 t40 0"/><path d="M600 470 q20 -10 40 0 t40 0"/></g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

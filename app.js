@@ -817,11 +817,10 @@ function beginInterview(person) {
   $("iv-hint").textContent = t("ivAsk");
   renderIvQuestions();
   showScreen("screen-interview");
-  if (person.cover) addCoverImage(person.cover);   // 대표 이미지를 먼저
   addBubble("person", tr(person.greeting) || tr(person.intro));
 }
 
-// 인물의 대표 이미지 (그림 + 설명)
+// 질문에 맞는 그림 (그림 + 설명) — 질문 다음, 답이 타이핑되기 전에 보여 줌
 function addCoverImage(cover) {
   const card = el("figure", "bubble from-person bubble-media iv-cover");
   const img = el("img");
@@ -900,6 +899,7 @@ function askQuestion(i) {
   if (iv.typing) return;
   const item = iv.person.qna[i];
   addBubble("me", tr(item.q), false);
+  if (item.media) addCoverImage(item.media);
   addBubble("person", tr(item.a), true, () => {
     if (item.compare) {
       const card = el("div", "bubble from-person bubble-media");

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9DAB4"/><stop offset="1" stop-color="#D2BC8C"/></linearGradient>
+<linearGradient id="river" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4C7390"/><stop offset="1" stop-color="#2F536D"/></linearGradient>
+<marker id="ah" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#8A2A20"/></marker>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .16 0"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#land)"/>
+<!-- 압록강 -->
+<path d="M0 150 Q200 120 400 160 Q600 200 800 150 L800 330 Q600 380 400 330 Q200 290 0 330Z" fill="url(#river)"/>
+<g fill="none" stroke="#C9DCE6" stroke-width="2" opacity=".5"><path d="M60 200 q30 -8 60 0"/><path d="M620 300 q30 -8 60 0"/><path d="M500 210 q30 -8 60 0"/><path d="M150 300 q30 -8 60 0"/></g>
+<!-- 위화도 섬 -->
+<path d="M250 240 Q300 200 420 214 Q540 228 560 256 Q520 290 400 288 Q280 286 250 240Z" fill="#CDB98A" stroke="#7A6440" stroke-width="2"/>
+<!-- 먼 산(요동 쪽, 위) -->
+<path d="M0 120 Q100 40 200 100 Q300 30 420 96 Q540 20 660 90 Q740 50 800 80 L800 0 L0 0Z" fill="#A9997A" opacity=".5"/>
+<!-- 군사(깃발) -->
+<g>
+<g fill="#8A2A20"><path d="M300 250 l0 -40 l22 8 l-22 8z"/><path d="M350 246 l0 -40 l22 8 l-22 8z"/><path d="M400 244 l0 -40 l22 8 l-22 8z"/><path d="M450 248 l0 -40 l22 8 l-22 8z"/><path d="M500 254 l0 -40 l22 8 l-22 8z"/></g>
+<g stroke="#3A2614" stroke-width="3"><line x1="300" y1="210" x2="300" y2="262"/><line x1="350" y1="206" x2="350" y2="258"/><line x1="400" y1="204" x2="400" y2="256"/><line x1="450" y1="208" x2="450" y2="260"/><line x1="500" y1="214" x2="500" y2="266"/></g>
+<g fill="#3A3E44"><circle cx="318" cy="262" r="8"/><circle cx="338" cy="266" r="8"/><circle cx="368" cy="262" r="8"/><circle cx="418" cy="262" r="8"/><circle cx="438" cy="266" r="8"/><circle cx="468" cy="266" r="8"/><circle cx="518" cy="270" r="8"/><circle cx="388" cy="268" r="8"/></g>
+</g>
+<!-- 군대를 돌리는 화살표 -->
+<path d="M560 236 Q680 160 620 110 Q560 70 520 120" fill="none" stroke="#8A2A20" stroke-width="7" stroke-dasharray="14 8" opacity=".55"/>
+<path d="M540 280 Q640 360 560 420 Q480 460 380 430" fill="none" stroke="#8A2A20" stroke-width="9" marker-end="url(#ah)"/>
+<!-- 아래쪽 마을(고려 땅) -->
+<g fill="#7A6A50"><path d="M200 430 l20 -16 l20 16z"/><path d="M240 450 l20 -16 l20 16z"/><path d="M160 452 l20 -16 l20 16z"/></g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

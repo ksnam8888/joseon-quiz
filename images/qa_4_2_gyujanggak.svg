@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E8CB"/><stop offset="1" stop-color="#DEC797"/></linearGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#50565E"/><stop offset="1" stop-color="#26292E"/></linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .16 0"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#sky)"/>
+<path d="M0 260 Q200 180 400 240 Q600 180 800 250 L800 500 L0 500Z" fill="#7E9468" opacity=".5"/>
+<!-- 연못 -->
+<path d="M120 420 Q400 380 680 420 L700 500 L100 500Z" fill="#4C7390"/>
+<g fill="none" stroke="#C9DCE6" stroke-width="2" opacity=".6"><path d="M220 450 q20 -6 40 0"/><path d="M500 460 q20 -6 40 0"/></g>
+<!-- 돌 기단·계단 -->
+<rect x="200" y="350" width="400" height="44" fill="#CDBFA2" stroke="#6E5E44" stroke-width="2"/>
+<rect x="370" y="350" width="60" height="70" fill="#D8CCB0" stroke="#6E5E44" stroke-width="2"/>
+<!-- 1층 -->
+<rect x="230" y="276" width="340" height="74" fill="#E6D6AE"/>
+<g fill="#8A2A20"><rect x="230" y="276" width="11" height="74"/><rect x="295" y="276" width="11" height="74"/><rect x="360" y="276" width="11" height="74"/><rect x="429" y="276" width="11" height="74"/><rect x="494" y="276" width="11" height="74"/><rect x="559" y="276" width="11" height="74"/></g>
+<!-- 책장 -->
+<g fill="#6B4A2B"><rect x="248" y="292" width="40" height="50"/><rect x="313" y="292" width="40" height="50"/><rect x="446" y="292" width="40" height="50"/><rect x="511" y="292" width="40" height="50"/></g>
+<g fill="#E8D9B0"><rect x="252" y="296" width="6" height="18"/><rect x="260" y="296" width="6" height="18"/><rect x="270" y="296" width="6" height="18"/><rect x="252" y="320" width="6" height="18"/><rect x="262" y="320" width="6" height="18"/><rect x="317" y="296" width="6" height="18"/><rect x="327" y="296" width="6" height="18"/><rect x="317" y="320" width="6" height="18"/><rect x="450" y="296" width="6" height="18"/><rect x="460" y="296" width="6" height="18"/><rect x="450" y="320" width="6" height="18"/><rect x="515" y="296" width="6" height="18"/><rect x="525" y="320" width="6" height="18"/></g>
+<rect x="225" y="266" width="350" height="11" fill="#2D5842"/>
+<path d="M170 282 Q200 252 250 248 L550 248 Q600 252 630 282 Q590 266 550 266 L250 266 Q210 266 170 282Z" fill="url(#roof)"/>
+<!-- 2층 -->
+<rect x="270" y="196" width="260" height="54" fill="#E6D6AE"/>
+<g fill="#8A2A20"><rect x="270" y="196" width="10" height="54"/><rect x="335" y="196" width="10" height="54"/><rect x="395" y="196" width="10" height="54"/><rect x="455" y="196" width="10" height="54"/><rect x="520" y="196" width="10" height="54"/></g>
+<rect x="266" y="188" width="268" height="10" fill="#2D5842"/>
+<path d="M200 200 Q230 168 280 164 L520 164 Q570 168 600 200 Q560 184 520 184 L280 184 Q240 184 200 200Z" fill="url(#roof)"/>
+<path d="M280 166 L320 120 L480 120 L520 166Z" fill="#3A3E44"/>
+<line x1="316" y1="121" x2="484" y2="121" stroke="#1E2024" stroke-width="7" stroke-linecap="round"/>
+<!-- 현판 -->
+<rect x="372" y="200" width="56" height="22" fill="#2A221A" stroke="#A9822B" stroke-width="2"/>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

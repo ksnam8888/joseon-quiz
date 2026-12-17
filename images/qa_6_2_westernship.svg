@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFE2C2"/><stop offset="1" stop-color="#D7C192"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D6680"/><stop offset="1" stop-color="#1F3B50"/></linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .16 0"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#sky)"/>
+<!-- 조선 해안 -->
+<path d="M0 240 Q80 170 170 220 Q230 180 300 250 L300 330 L0 330Z" fill="#8C7B5B"/>
+<g fill="#6E5E44"><path d="M60 300 l16 -14 l16 14z"/><path d="M110 296 l16 -14 l16 14z"/><path d="M160 306 l16 -14 l16 14z"/></g>
+<rect y="310" width="800" height="190" fill="url(#sea)"/>
+<!-- 연기 -->
+<g fill="#5A5550" opacity=".55"><circle cx="560" cy="150" r="22"/><circle cx="590" cy="118" r="28"/><circle cx="630" cy="90" r="32"/><circle cx="680" cy="70" r="30"/></g>
+<!-- 서양 배(증기선) -->
+<path d="M360 380 L740 380 L720 420 Q700 432 680 432 L400 432 Q380 432 360 380Z" fill="#2E2A26"/>
+<rect x="380" y="360" width="340" height="22" fill="#5A4A3A"/>
+<g fill="#E8D9B0"><circle cx="420" cy="404" r="5"/><circle cx="460" cy="404" r="5"/><circle cx="500" cy="404" r="5"/><circle cx="540" cy="404" r="5"/><circle cx="580" cy="404" r="5"/><circle cx="620" cy="404" r="5"/><circle cx="660" cy="404" r="5"/></g>
+<rect x="540" y="270" width="26" height="92" fill="#3A3430"/><rect x="536" y="266" width="34" height="10" fill="#8A2A20"/>
+<!-- 돛대와 돛 -->
+<g stroke="#2A2420" stroke-width="4"><line x1="450" y1="362" x2="450" y2="170"/><line x1="650" y1="362" x2="650" y2="190"/></g>
+<g fill="#F2EBDA" stroke="#8C8070" stroke-width="2">
+<path d="M410 190 L490 190 L484 240 L416 240Z"/><path d="M404 250 L496 250 L488 310 L412 310Z"/>
+<path d="M614 210 L686 210 L680 254 L620 254Z"/><path d="M608 262 L692 262 L684 320 L616 320Z"/>
+</g>
+<path d="M450 170 L480 178 L450 186Z" fill="#22405F"/>
+<!-- 물결 -->
+<g fill="none" stroke="#E8DCC0" stroke-width="2.4" opacity=".5"><path d="M330 450 q20 -10 40 0 t40 0 t40 0"/><path d="M600 460 q20 -10 40 0 t40 0"/><path d="M80 420 q20 -10 40 0 t40 0"/></g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

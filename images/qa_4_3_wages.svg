@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#F6ECD3"/><stop offset="1" stop-color="#DCC79C"/></radialGradient>
+<radialGradient id="coin" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#C9A86A"/><stop offset="1" stop-color="#7A5A2A"/></radialGradient>
+<pattern id="stone" width="48" height="24" patternUnits="userSpaceOnUse"><rect width="48" height="24" fill="#CDBFA0"/><path d="M0 0 H48 M0 12 H48 M24 0 V12 M0 12 V24 M48 12 V24" stroke="#8C7B5B" stroke-width="1.4"/></pattern>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .16 0"/></filter>
+<g id="c"><circle r="40" fill="url(#coin)" stroke="#4A3418" stroke-width="3"/><rect x="-11" y="-11" width="22" height="22" fill="#E9DAB4" stroke="#4A3418" stroke-width="3"/>
+<g font-family="Gungsuh, 궁서, GungSeo, serif" font-size="16" font-weight="700" fill="#3A2614" text-anchor="middle"><text y="-17">常</text><text y="31">平</text><text x="-25" y="6">寶</text><text x="25" y="6">通</text></g></g>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<!-- 뒤: 성벽 쌓는 모습 -->
+<rect x="0" y="120" width="800" height="150" fill="url(#stone)" opacity=".55"/>
+<g fill="#5A4A36" opacity=".45">
+<circle cx="140" cy="100" r="16"/><rect x="128" y="116" width="24" height="44" rx="8"/>
+<circle cx="640" cy="96" r="16"/><rect x="628" y="112" width="24" height="44" rx="8"/>
+<rect x="660" y="120" width="40" height="26"/>
+</g>
+<!-- 엽전 꾸러미 -->
+<path d="M160 430 Q400 400 640 430 L640 470 L160 470Z" fill="#B9A57C"/>
+<use href="#c" transform="translate(300 380)"/>
+<use href="#c" transform="translate(390 400)"/>
+<use href="#c" transform="translate(480 380)"/>
+<use href="#c" transform="translate(345 320)"/>
+<use href="#c" transform="translate(435 320)"/>
+<use href="#c" transform="translate(390 262)"/>
+<!-- 엽전 꿰미 끈 -->
+<path d="M200 300 Q220 380 260 420" fill="none" stroke="#8A2A20" stroke-width="5"/>
+<g transform="translate(220 330) rotate(70)"><rect x="-6" y="-24" width="12" height="48" rx="4" fill="#9A7A42" stroke="#4A3418" stroke-width="2"/></g>
+<g transform="translate(240 372) rotate(55)"><rect x="-6" y="-24" width="12" height="48" rx="4" fill="#9A7A42" stroke="#4A3418" stroke-width="2"/></g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

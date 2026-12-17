@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#F6ECD3"/><stop offset="1" stop-color="#DCC79C"/></radialGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .16 0"/></filter>
+<filter id="sh"><feDropShadow dx="5" dy="6" stdDeviation="5" flood-color="#3A2A12" flood-opacity=".4"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<!-- 벽에 붙은 방(한자 글) -->
+<g filter="url(#sh)">
+<rect x="70" y="60" width="380" height="330" fill="#FBF5E4" stroke="#7A5A30" stroke-width="3"/>
+</g>
+<g font-family="Gungsuh, 궁서, GungSeo, serif" font-size="34" fill="#1C1814" text-anchor="middle">
+<text x="410" y="110">告</text><text x="410" y="150">示</text><text x="410" y="190">百</text><text x="410" y="230">姓</text><text x="410" y="270">當</text><text x="410" y="310">納</text><text x="410" y="350">稅</text>
+<text x="360" y="110">某</text><text x="360" y="150">月</text><text x="360" y="190">某</text><text x="360" y="230">日</text><text x="360" y="270">官</text><text x="360" y="310">廳</text><text x="360" y="350">前</text>
+<text x="310" y="110">違</text><text x="310" y="150">者</text><text x="310" y="190">必</text><text x="310" y="230">罰</text><text x="310" y="270">之</text>
+<text x="260" y="110">各</text><text x="260" y="150">別</text><text x="260" y="190">申</text><text x="260" y="230">飭</text>
+<text x="210" y="110">事</text>
+</g>
+<!-- 고개를 갸웃하는 백성 -->
+<g transform="translate(560 140)">
+<path d="M-70 340 Q-70 200 0 190 Q70 200 70 340Z" fill="#EDE3CC" stroke="#6E5E44" stroke-width="3"/>
+<path d="M-10 196 L0 260 L10 196" fill="none" stroke="#6E5E44" stroke-width="3"/>
+<circle cx="0" cy="140" r="56" fill="#F2D3B0" stroke="#6E5E44" stroke-width="3"/>
+<path d="M-56 128 Q-40 80 0 82 Q40 80 56 128 Q30 110 0 112 Q-30 110 -56 128Z" fill="#2A221A"/>
+<circle cx="0" cy="78" r="14" fill="#2A221A"/>
+<circle cx="-20" cy="146" r="5" fill="#2A221A"/><circle cx="20" cy="146" r="5" fill="#2A221A"/>
+<path d="M-14 174 Q0 166 14 174" fill="none" stroke="#6E5E44" stroke-width="3"/>
+<path d="M-36 128 L-10 134" stroke="#2A221A" stroke-width="3"/><path d="M36 124 L12 132" stroke="#2A221A" stroke-width="3"/>
+<path d="M58 250 Q110 200 80 160" fill="none" stroke="#6E5E44" stroke-width="14" stroke-linecap="round"/>
+<circle cx="78" cy="156" r="14" fill="#F2D3B0" stroke="#6E5E44" stroke-width="3"/>
+</g>
+<g font-family="'Noto Sans KR', Arial, sans-serif" font-weight="900" fill="#8A2A20">
+<text x="640" y="100" font-size="70">?</text><text x="700" y="160" font-size="50">?</text><text x="600" y="60" font-size="40">?</text>
+</g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

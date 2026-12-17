@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#F6ECD3"/><stop offset="1" stop-color="#DCC79C"/></radialGradient>
+<linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#50565E"/><stop offset="1" stop-color="#26292E"/></linearGradient>
+<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .16 0"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<!-- 옛 지도처럼: 둘러싼 산 -->
+<g fill="#6F8A5A" stroke="#3E5232" stroke-width="2">
+<path d="M310 120 L360 40 L410 120Z"/><path d="M360 120 L400 60 L440 120Z"/>
+<path d="M150 200 L190 130 L230 200Z"/><path d="M120 260 L160 200 L200 260Z"/>
+<path d="M580 200 L620 130 L660 200Z"/><path d="M600 260 L640 200 L680 260Z"/>
+<path d="M360 360 L400 300 L440 360Z"/>
+</g>
+<!-- 도성(성곽) -->
+<path d="M200 220 Q220 130 400 120 Q580 130 610 220 Q620 320 520 350 Q400 380 280 350 Q190 320 200 220Z" fill="none" stroke="#7A5A30" stroke-width="5" stroke-dasharray="12 6"/>
+<!-- 궁궐 -->
+<rect x="350" y="190" width="100" height="40" fill="#E6D6AE" stroke="#8A2A20" stroke-width="3"/>
+<path d="M330 196 Q360 172 400 168 Q440 172 470 196 Q440 186 400 186 Q360 186 330 196Z" fill="url(#roof)"/>
+<!-- 마을 집들 -->
+<g fill="#8C7B5B"><path d="M260 280 l14 -12 l14 12z"/><path d="M300 300 l14 -12 l14 12z"/><path d="M480 290 l14 -12 l14 12z"/><path d="M520 270 l14 -12 l14 12z"/><path d="M440 320 l14 -12 l14 12z"/><path d="M330 330 l14 -12 l14 12z"/><path d="M250 240 l14 -12 l14 12z"/><path d="M540 230 l14 -12 l14 12z"/></g>
+<!-- 한강 -->
+<path d="M0 420 Q150 380 300 420 Q450 460 600 410 Q700 380 800 400 L800 460 Q700 440 600 470 Q450 510 300 480 Q150 440 0 480Z" fill="#4C7390"/>
+<g fill="none" stroke="#C9DCE6" stroke-width="2" opacity=".6"><path d="M100 440 q20 -6 40 0"/><path d="M420 460 q20 -6 40 0"/><path d="M660 425 q20 -6 40 0"/></g>
+<!-- 배 -->
+<g fill="#6B4A2B"><path d="M200 436 L250 436 L242 446 L208 446Z"/><path d="M560 430 L610 430 L602 440 L568 440Z"/></g>
+<g stroke="#3A2614" stroke-width="2"><line x1="225" y1="436" x2="225" y2="414"/><line x1="585" y1="430" x2="585" y2="408"/></g>
+<rect width="800" height="500" filter="url(#n)"/>
+</svg>

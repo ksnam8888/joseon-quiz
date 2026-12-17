@@ -1167,6 +1167,7 @@ const PERSON1_INTERVIEW = {
   },
   qna: [
     {
+      media: { image: "images/cover_1_gyeongbokgung.svg", caption: { ko: "경복궁 — 조선의 으뜸 궁궐", zh: "景福宫——朝鲜的正宫", ja: "景福宮 — 朝鮮の正宮", en: "Gyeongbokgung, Joseon's main palace", vi: "Cung Gyeongbok — cung điện chính của Joseon" } },
       q: { ko: "어떤 일을 하셨나요?", zh: "您做了哪些事？", ja: "どんなことをしたのですか？",
            en: "What did you do?", vi: "Ông đã làm những việc gì?" },
       a: {
@@ -1178,6 +1179,7 @@ const PERSON1_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_1_2_wihwado.svg", caption: { ko: "위화도 회군 — 압록강의 섬 위화도에서 군대를 돌림", zh: "威化岛回军——在鸭绿江上的威化岛调转军队", ja: "威化島回軍 — 鴨緑江の島・威化島から軍を引き返す", en: "The retreat from Wihwado, an island in the Amnok River", vi: "Quay quân ở Wihwado — hòn đảo trên sông Amnok" } },
       q: { ko: "그때 어떤 어려움이 있었나요?", zh: "那时遇到了什么困难？", ja: "そのころ、どんな苦労がありましたか？",
            en: "What problems were there back then?", vi: "Hồi đó có những khó khăn gì?" },
       a: {
@@ -1189,6 +1191,7 @@ const PERSON1_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_1_3_hanyang.svg", caption: { ko: "한양 — 산으로 둘러싸이고 한강이 흐르는 도읍", zh: "汉阳——群山环绕、汉江流过的都城", ja: "漢陽 — 山に囲まれ漢江が流れる都", en: "Hanyang, a capital ringed by mountains beside the Han River", vi: "Hanyang — kinh đô có núi bao quanh và sông Hán chảy qua" } },
       q: { ko: "백성에게 어떤 도움이 되었나요?", zh: "这对百姓有什么帮助？", ja: "民にどんな役に立ちましたか？",
            en: "How did it help the people?", vi: "Việc đó giúp ích gì cho người dân?" },
       a: {
@@ -1248,6 +1251,7 @@ const PERSON2_INTERVIEW = {
   },
   qna: [
     {
+      media: { image: "images/cover_2_hunminjeongeum.svg", caption: { ko: "『훈민정음』 — 백성을 가르치는 바른 소리", zh: "《训民正音》——教百姓的正确的音", ja: "『訓民正音』 — 民に教える正しい音", en: "Hunminjeongeum: the correct sounds for teaching the people", vi: "Huấn dân chính âm — âm đúng để dạy dân" } },
       q: { ko: "어떤 일을 하셨나요?", zh: "您做了哪些事？", ja: "どんなことをしたのですか？",
            en: "What did you do?", vi: "Ngài đã làm những việc gì?" },
       a: {
@@ -1259,6 +1263,7 @@ const PERSON2_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_2_2_hanja.svg", caption: { ko: "한자로만 쓰인 글 — 글을 모르는 백성에게는 너무 어려웠어요", zh: "只用汉字写的文字——对不识字的百姓来说太难了", ja: "漢字だけの文 — 文字を知らない民にはむずかしすぎました", en: "Writing only in Chinese characters was too hard for ordinary people", vi: "Văn bản toàn chữ Hán — quá khó với người dân không biết chữ" } },
       q: { ko: "그때 어떤 어려움이 있었나요?", zh: "那时遇到了什么困难？", ja: "そのころ、どんな苦労がありましたか？",
            en: "What problems were there back then?", vi: "Hồi đó có những khó khăn gì?" },
       a: {
@@ -1278,6 +1283,7 @@ const PERSON2_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_2_3_science.svg", caption: { ko: "측우기(왼쪽)와 앙부일구(오른쪽)", zh: "测雨器（左）和仰釜日晷（右）", ja: "測雨器（左）と仰釜日晷（右）", en: "The rain gauge (left) and the sundial Angbuilgu (right)", vi: "Máy đo mưa (trái) và đồng hồ mặt trời Angbuilgu (phải)" } },
       q: { ko: "백성에게 어떤 도움이 되었나요?", zh: "这对百姓有什么帮助？", ja: "民にどんな役に立ちましたか？",
            en: "How did it help the people?", vi: "Việc đó giúp ích gì cho người dân?" },
       a: {
@@ -1334,21 +1340,24 @@ const PERSON3_INTERVIEW = {
               en: "Nice to meet you! I'm Yi Sun-sin, the admiral who led the Joseon navy in the Imjin War. What would you like to know?",
               vi: "Rất vui được gặp em! Tôi là Yi Sun-sin, vị tướng chỉ huy thủy quân Joseon trong chiến tranh Imjin. Em muốn hỏi điều gì?" },
   qna: [
-    { q: { ko: "어떤 일을 하셨나요?", zh: "您做了哪些事？", ja: "どんなことをしましたか？",
+    { media: { image: "images/cover_3_geobukseon.svg", caption: { ko: "거북선 — 등에 뾰족한 쇠못을 꽂은 배", zh: "龟船——背上插着尖铁钉的船", ja: "亀甲船 — 背中にとがった鉄のくぎを付けた船", en: "The turtle ship, with sharp iron spikes on its back", vi: "Thuyền rùa — trên lưng gắn đinh sắt nhọn" } },
+      q: { ko: "어떤 일을 하셨나요?", zh: "您做了哪些事？", ja: "どんなことをしましたか？",
            en: "What did you do?", vi: "Ông đã làm những việc gì?" },
       a: { ko: "나는 전쟁이 일어나기 전부터 거북선을 만들고 군사들을 훈련시키며 미리 전쟁을 대비했어요. 임진왜란이 일어나자 조선 수군을 이끌고 바다에서 여러 번 일본군을 물리쳤어요. 특히 한산도 대첩에서는 학이 날개를 펼친 모양으로 적의 배를 에워싸 크게 이겼어요.",
            zh: "战争爆发之前，我就造好了龟船，训练士兵，提前做好了准备。壬辰倭乱爆发后，我率领朝鲜水军在海上多次打败了日军。特别是在闲山岛大捷中，我们用像鹤展开翅膀一样的阵形包围敌船，取得了大胜。",
            ja: "わたしは戦争が起こる前から亀甲船をつくり、兵士を訓練して、前もって戦いにそなえました。壬辰倭乱が起こると、朝鮮の水軍をひきいて海で何度も日本軍を打ち負かしました。とくに閑山島大捷では、鶴がつばさを広げた形で敵の船をかこみ、大勝利しました。",
            en: "Even before the war started, I built turtle ships and trained my soldiers to get ready. When the Imjin War began, I led the Joseon navy and beat the Japanese forces at sea many times. At the Battle of Hansando, we surrounded the enemy ships in the shape of a crane spreading its wings and won a great victory.",
            vi: "Ngay từ trước khi chiến tranh xảy ra, tôi đã đóng thuyền rùa và luyện tập cho binh lính để chuẩn bị sẵn. Khi chiến tranh Imjin nổ ra, tôi chỉ huy thủy quân Joseon và nhiều lần đánh bại quân Nhật trên biển. Nhất là ở trận Hansando, chúng tôi dàn thuyền theo hình con hạc dang cánh để bao vây thuyền địch và đã thắng lớn." } },
-    { q: { ko: "그때 어떤 어려움이 있었나요?", zh: "那时遇到了什么困难？", ja: "そのころ、どんな苦労がありましたか？",
+    { media: { image: "images/qa_3_2_invasion.svg", caption: { ko: "임진왜란 — 바다를 건너 몰려온 일본의 배들", zh: "壬辰倭乱——渡海而来的日本船只", ja: "壬辰倭乱 — 海をわたって押し寄せた日本の船", en: "The Imjin War: Japanese ships crossing the sea", vi: "Chiến tranh Imjin — tàu Nhật vượt biển kéo đến" } },
+      q: { ko: "그때 어떤 어려움이 있었나요?", zh: "那时遇到了什么困难？", ja: "そのころ、どんな苦労がありましたか？",
            en: "What was hard back then?", vi: "Khi đó ông gặp những khó khăn gì?" },
       a: { ko: "일본군이 갑자기 많은 군사를 이끌고 쳐들어와서, 땅에서는 조선군이 계속 밀리고 임금님도 피란을 떠나야 했어요. 우리 수군도 배와 군사가 넉넉하지 않았어요. 그래도 나는 바다의 물길을 잘 살피고 군사들과 힘을 모아 끝까지 바다를 지켰어요.",
            zh: "日军突然带着很多士兵打了过来，朝鲜军队在陆地上节节败退，连国王也不得不去避难。我们水军的船和士兵也不多。但是我仔细观察海上的水路，和士兵们齐心协力，一直守住了大海。",
            ja: "日本軍がとつぜん大勢の兵士で攻めこんできて、陸では朝鮮軍がおされつづけ、王さまもひなんしなければなりませんでした。わたしたち水軍も、船や兵士が十分ではありませんでした。それでもわたしは海の流れをよく調べ、兵士たちと力を合わせて最後まで海を守りました。",
            en: "The Japanese army suddenly invaded with many soldiers. On land, the Joseon army kept losing, and even the king had to flee. Our navy did not have many ships or soldiers either. But I studied the sea routes carefully, worked together with my soldiers, and protected the sea to the end.",
            vi: "Quân Nhật bất ngờ kéo rất nhiều binh lính đánh vào. Trên đất liền, quân Joseon liên tục bị đẩy lùi, ngay cả nhà vua cũng phải đi lánh nạn. Thủy quân của chúng tôi cũng không có nhiều thuyền và binh lính. Nhưng tôi quan sát kỹ đường đi trên biển, cùng binh lính đồng lòng và bảo vệ vùng biển đến cùng." } },
-    { q: { ko: "백성에게 어떤 도움이 되었나요?", zh: "这对百姓有什么帮助？", ja: "民にとってどんな助けになりましたか？",
+    { media: { image: "images/qa_3_3_hakikjin.svg", caption: { ko: "학익진 — 학이 날개를 펼친 모양으로 적을 에워쌈", zh: "鹤翼阵——像鹤展开翅膀一样包围敌人", ja: "鶴翼の陣 — 鶴が翼を広げた形で敵を囲む", en: "The crane-wing formation surrounding the enemy", vi: "Thế trận cánh hạc — bao vây địch như hạc dang cánh" } },
+      q: { ko: "백성에게 어떤 도움이 되었나요?", zh: "这对百姓有什么帮助？", ja: "民にとってどんな助けになりましたか？",
            en: "How did that help the people?", vi: "Việc đó giúp gì cho người dân?" },
       a: { ko: "우리 수군이 바다를 지켜서 일본군이 배로 군사와 식량을 마음대로 옮기지 못했어요. 그 덕분에 곡식이 많이 나는 전라도 지역을 지킬 수 있었어요. 나는 언제나 백성과 나라를 지키는 것을 가장 먼저 생각했어요.",
            zh: "因为我们水军守住了大海，日军没办法随意用船运送士兵和粮食。多亏这样，盛产粮食的全罗道地区才得以保住。我始终把守护百姓和国家放在第一位。",
@@ -1400,21 +1409,24 @@ const PERSON4_INTERVIEW = {
               en: "Welcome! I'm King Jeongjo, a king who worked hard to change and improve Joseon in its later years. What would you like to know?",
               vi: "Chào mừng em! Tôi là vua Jeongjo, vị vua đã cố gắng đổi mới đất nước vào cuối thời Joseon. Em muốn hỏi điều gì?" },
   qna: [
-    { q: { ko: "어떤 일을 하셨나요?", zh: "您做了哪些事？", ja: "どんなことをしましたか？",
+    { media: { image: "images/cover_4_hwaseong.svg", caption: { ko: "수원 화성 — 정조가 쌓은 튼튼한 성", zh: "水原华城——正祖修筑的坚固城池", ja: "水原華城 — 正祖が築いたじょうぶな城", en: "Hwaseong Fortress, the strong fortress Jeongjo built", vi: "Thành Hwaseong — tòa thành vững chắc do Jeongjo xây" } },
+      q: { ko: "어떤 일을 하셨나요?", zh: "您做了哪些事？", ja: "どんなことをしましたか？",
            en: "What did you do?", vi: "Ngài đã làm những việc gì?" },
       a: { ko: "나는 궁궐 안에 규장각을 만들어 책을 모으고, 학자들이 공부하며 나랏일을 연구하게 했어요. 또 수원에 화성을 쌓았는데, 정약용이 만든 거중기를 써서 무거운 돌을 쉽게 들어 올렸어요.",
            zh: "我在宫里设立了奎章阁，收集书籍，让学者们在那里学习、研究国家大事。我还在水原修建了华城，用丁若镛制作的举重机轻松举起了重石。",
            ja: "わたしは宮殿の中に奎章閣をつくって本を集め、学者たちが勉強しながら国の仕事を研究できるようにしました。また水原に華城を築きましたが、丁若鏞がつくった挙重機を使って重い石をかんたんに持ち上げました。",
            en: "I set up Gyujanggak in the palace. It collected books, and scholars studied there and researched how to run the country. I also built Hwaseong Fortress in Suwon, using the Geojunggi made by Jeong Yak-yong to lift heavy stones easily.",
            vi: "Tôi lập ra Gyujanggak (Khuê Chương Các) trong cung để thu thập sách và cho các học giả học tập, nghiên cứu việc nước. Tôi còn xây thành Hwaseong ở Suwon, dùng Geojunggi do Jeong Yak-yong làm ra để nâng đá nặng một cách dễ dàng." } },
-    { q: { ko: "그때 어떤 어려움이 있었나요?", zh: "那时遇到了什么困难？", ja: "そのころ、どんな苦労がありましたか？",
+    { media: { image: "images/qa_4_2_gyujanggak.svg", caption: { ko: "규장각 — 책을 모으고 학자들이 공부한 곳", zh: "奎章阁——收藏书籍、学者们学习的地方", ja: "奎章閣 — 本を集め学者が学んだところ", en: "Gyujanggak, where books were kept and scholars studied", vi: "Gyujanggak — nơi lưu giữ sách và học giả nghiên cứu" } },
+      q: { ko: "그때 어떤 어려움이 있었나요?", zh: "那时遇到了什么困难？", ja: "そのころ、どんな苦労がありましたか？",
            en: "What was hard back then?", vi: "Khi đó ngài gặp những khó khăn gì?" },
       a: { ko: "그때 신하들은 여러 무리(붕당)로 나뉘어 서로 다투곤 했어요. 그래서 나는 할아버지 영조처럼 여러 무리에서 인재를 고르게 뽑으려고 했어요. 또 서얼처럼 신분 때문에 능력이 있어도 관리가 되기 어려운 사람이 많아서, 규장각의 관리로 뽑아 일하게 했어요.",
            zh: "那时大臣们分成好几派（朋党），常常互相争斗。所以我像祖父英祖一样，努力从各派中公平地选拔人才。另外，像庶孽这样的人，因为身份的缘故，就算有能力也很难当官，所以我把他们选为奎章阁的官员，让他们来工作。",
            ja: "そのころ家来たちはいくつかのグループ（朋党）に分かれて、よく争っていました。そこでわたしは、おじいさんの英祖のように、いろいろなグループから人材をかたよりなく選ぼうとしました。また庶孽のように、身分のせいで力があっても役人になりにくい人が多かったので、奎章閣の役人に選んで働いてもらいました。",
            en: "Back then, officials were split into groups (factions) and often argued with each other. So, like my grandfather King Yeongjo, I tried to choose talented people fairly from every group. Also, people like the seoeol, children of yangban fathers and lower-class mothers, found it hard to become officials no matter how able they were. So I chose some of them to work at Gyujanggak.",
            vi: "Khi đó các quan chia thành nhiều phe (bè phái) và hay tranh cãi với nhau. Vì vậy, giống như ông nội tôi là vua Yeongjo, tôi cố gắng chọn người tài một cách công bằng từ mọi phe. Ngoài ra, nhiều người như seoeol, con của cha là yangban và mẹ có thân phận thấp, dù giỏi cũng khó được làm quan, nên tôi đã chọn họ làm quan ở Gyujanggak." } },
-    { q: { ko: "백성을 위해 어떤 마음이었나요?", zh: "您对百姓有怎样的心意？", ja: "民のためにどんな思いでしたか？",
+    { media: { image: "images/qa_4_3_wages.svg", caption: { ko: "품삯 — 화성을 쌓은 백성에게 준 엽전", zh: "工钱——发给修筑华城的百姓的铜钱", ja: "賃金 — 華城を築いた民にわたした銭", en: "Wages: coins paid to the people who built the fortress", vi: "Tiền công — tiền đồng trả cho người dân xây thành" } },
+      q: { ko: "백성을 위해 어떤 마음이었나요?", zh: "您对百姓有怎样的心意？", ja: "民のためにどんな思いでしたか？",
            en: "How did you care for the people?", vi: "Ngài đã quan tâm đến người dân như thế nào?" },
       a: { ko: "나는 궁궐 밖으로 나갈 때마다 백성들의 어려운 이야기를 직접 듣고 해결해 주려고 했어요. 수원 화성을 쌓을 때도 일한 백성들에게 품삯을 주었어요. 신분보다 능력을 보고 사람을 쓰고, 백성의 목소리를 듣는 나라를 만들고 싶었어요.",
            zh: "每次走出宫外，我都会亲自听百姓诉说困难，并努力帮他们解决。修建水原华城时，我也给干活的百姓发了工钱。我想建设一个看能力而不看身份用人、愿意倾听百姓声音的国家。",
@@ -1469,6 +1481,7 @@ const PERSON5_INTERVIEW = {
   },
   qna: [
     {
+      media: { image: "images/cover_5_geojunggi.svg", caption: { ko: "거중기 — 도르래로 무거운 돌을 들어 올림", zh: "举重机——用滑轮吊起重石", ja: "挙重機 — 滑車で重い石を持ち上げる", en: "The Geojunggi lifts heavy stones with pulleys", vi: "Geojunggi — dùng ròng rọc nâng đá nặng" } },
       q: {
         ko: "어떤 일을 하셨나요?",
         zh: "您做了哪些事情？",
@@ -1485,6 +1498,7 @@ const PERSON5_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_5_2_exile.svg", caption: { ko: "유배지 — 멀리 떨어진 곳에서도 공부를 이어 감", zh: "流放地——在遥远的地方也继续学习", ja: "流刑地 — 遠くはなれた所でも学び続ける", en: "Exile: studying on, far from home", vi: "Nơi lưu đày — vẫn tiếp tục học ở nơi xa xôi" } },
       q: {
         ko: "어떤 어려움이 있었나요?",
         zh: "您遇到过什么困难吗？",
@@ -1501,6 +1515,7 @@ const PERSON5_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_5_3_mokminsimseo.svg", caption: { ko: "『목민심서』 — 백성을 아끼는 관리의 마음가짐", zh: "《牧民心书》——爱护百姓的官员应有的心态", ja: "『牧民心書』 — 民を大切にする役人の心がまえ", en: "Mongmin Simseo: how officials should care for the people", vi: "Mục dân tâm thư — tấm lòng quan lại thương dân" } },
       q: {
         ko: "백성에게 어떤 도움이 되었나요?",
         zh: "这些对百姓有什么帮助？",
@@ -1578,6 +1593,7 @@ const PERSON6_INTERVIEW = {
   },
   qna: [
     {
+      media: { image: "images/cover_1_gyeongbokgung.svg", caption: { ko: "경복궁 — 흥선대원군이 다시 지은 궁궐", zh: "景福宫——兴宣大院君重建的王宫", ja: "景福宮 — 興宣大院君が建て直した王宮", en: "Gyeongbokgung, rebuilt by Heungseon Daewongun", vi: "Cung Gyeongbok — được Hưng Tuyên Đại viện quân xây lại" } },
       q: {
         ko: "어떤 일을 하셨나요?",
         zh: "您做了哪些事情？",
@@ -1594,6 +1610,7 @@ const PERSON6_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_6_2_westernship.svg", caption: { ko: "이양선 — 조선 바다에 나타난 서양의 배", zh: "异样船——出现在朝鲜海域的西洋船", ja: "異様船 — 朝鮮の海にあらわれた西洋の船", en: "Strange ships: Western ships off Joseon's coast", vi: "Thuyền lạ — tàu phương Tây xuất hiện ở biển Joseon" } },
       q: {
         ko: "그때 어떤 어려움이 있었나요?",
         zh: "那时遇到了什么困难？",
@@ -1610,6 +1627,7 @@ const PERSON6_INTERVIEW = {
       }
     },
     {
+      media: { image: "images/qa_6_3_port.svg", caption: { ko: "강화도 조약 뒤 문을 연 항구", zh: "江华岛条约后开放的港口", ja: "江華島条約のあとに開かれた港", en: "A port opened after the Treaty of Ganghwa", vi: "Cảng được mở sau Hiệp ước Ganghwa" } },
       q: {
         ko: "그 뒤 조선은 어떻게 되었나요?",
         zh: "后来朝鲜怎么样了？",
