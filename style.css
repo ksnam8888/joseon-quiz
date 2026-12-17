@@ -214,6 +214,15 @@ main {
 .hero { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; }
 .hero-sub { margin: 0 0 6px; font-size: 1.15rem; color: var(--ink-soft); }
 .hero-sub b { color: var(--red); }
+/* 첫 화면 배너 그림 */
+.start-banner { width: 100%; }
+.start-banner img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+  max-width: calc(48vh * 16 / 9); margin: 0 auto;   /* 큰 화면에서도 입력칸이 함께 보이도록 높이를 화면의 절반쯤으로 */
+  border-radius: var(--radius); border: 3px solid var(--gold);
+  box-shadow: 0 10px 26px rgba(40, 25, 5, 0.35);
+}
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 .start-form { display: flex; flex-direction: column; gap: 18px; padding-top: 30px; }
 .field { display: flex; flex-direction: column; gap: 6px; }
@@ -271,7 +280,7 @@ html:lang(en), html:lang(vi) {
 html:lang(en) .brush-title, html:lang(vi) .brush-title { letter-spacing: 0; }
 
 @media (min-width: 820px) {
-  #screen-start { grid-template-columns: 1.1fr 1fr; min-height: calc(100vh - 180px); }
+  #screen-start .start-form { width: 100%; max-width: 620px; margin: 0 auto; }
 }
 
 /* ---------- 2. 메인 화면: 왼쪽 형성평가, 오른쪽 인터뷰 ---------- */

@@ -22,13 +22,10 @@
 
     <!-- 1. 시작 화면 -->
     <section class="screen" id="screen-start" data-screen>
-      <div class="hero">
-        <h1 class="brush-title" data-i18n="appTitle"></h1>
-        <p class="hero-sub" data-i18n-html="heroSub"></p>
-        <figure class="char-card">
-          <div class="char-frame"><img src="images/rank_nobi_happy.webp" data-i18n-alt="alt_nobiHappy" alt=""></div>
-          <figcaption class="nameplate" data-i18n="rank_nobi"></figcaption>
-        </figure>
+      <!-- 첫 화면 그림(배너). 그림을 바꾸려면 images/start_banner.webp 파일만 바꾸면 돼요 -->
+      <div class="hero start-banner">
+        <h1 class="sr-only" data-i18n="appTitle"></h1>
+        <img src="images/start_banner.webp" alt="조선시대 역사 퀴즈 — 아는 만큼 신분 상승, 나도 조선의 왕이 될 수 있다!" width="2000" height="1125">
       </div>
 
       <form class="panel start-form" id="start-form" novalidate>
